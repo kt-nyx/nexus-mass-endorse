@@ -51,7 +51,12 @@ Updates are delivered automatically via the script's `@updateURL`.
 
 ## Credits
 
-Inspired by earlier community "Nexus endorsement manager" userscripts. This version is a rewrite that uses the Nexus v2 GraphQL API for endorsing and integrates its controls into the native page header.
+This script builds on earlier community "Nexus Endorsement Manager" userscripts:
+
+- **[Nexus Endorsement Manager](https://gist.github.com/pointfeev/aa70c3d600698df40141c3a79ad9bf59)** by [pointfeev](https://github.com/pointfeev) — the original, which established the approach of reading your download history and endorsing each mod through the site.
+- **[Nexus Endorsement Manager – Fork](https://gist.github.com/wefalltomorrow/42095f51e9558b44edef39277930ca6d)** by [wefalltomorrow](https://github.com/wefalltomorrow) — an updated fork that added skipping already-endorsed mods and adjustable throttling.
+
+This version is a ground-up rewrite that endorses via the Nexus **v2 GraphQL API** (`createModEndorsement` / `abstainFromModEndorsement`) instead of the older internal endpoint, and integrates its controls into the native page header.
 
 ## License
 
