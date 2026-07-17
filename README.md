@@ -32,6 +32,7 @@ Updates are delivered automatically via the script's `@updateURL`.
 2. Go to **[My Content → Download History](https://www.nexusmods.com/users/myaccount?tab=download+history)**.
 3. A control row appears below the *Blocked users / Analytics / My profile* buttons:
    - Leave **Game domain** blank to endorse every game, or type a domain like `baldursgate3` to limit it.
+      - You can get this from the game's nexus link, e.g. "https://www.nexusmods.com/games/**baldursgate3**" for Baldur's Gate 3
    - Adjust **Delay (ms)** if you like (default `750`).
    - Click **Endorse all mods** (or **Abstain all** to reverse). Watch the progress log; hit **Stop** anytime.
 
@@ -44,8 +45,8 @@ Updates are delivered automatically via the script's `@updateURL`.
 ## Notes & caveats
 
 - You must be **logged in**; the script acts as you, with no API key.
-- It relies on Nexus's internal download-history endpoint and their v2 GraphQL API. If Nexus changes either, the script may need an update.
-- Endorsements are per-mod and reversible with **Abstain all**.
+- It relies on Nexus's internal download-history endpoint and their v2 GraphQL API. If Nexus changes either, the script may need to update.
+- Endorsements are per-mod and reversible with **Abstain all** or manually un-endorsing yourself.
 - Be reasonable with the delay to avoid rate-limiting (the script waits and retries on HTTP 429).
 
 ## Credits
