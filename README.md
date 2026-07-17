@@ -20,11 +20,12 @@ Nexus only lets you endorse mods you've downloaded, and there's no built-in "end
 ## Install
 
 1. Install a userscript manager: [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
-2. **One-click:** open the raw script — your manager will offer to install it:
-   [`nexus-mass-endorse.user.js`](https://raw.githubusercontent.com/kt-nyx/nexus-mass-endorse/main/nexus-mass-endorse.user.js)
-   *(or)* create a new script in your manager and paste the contents of [`nexus-mass-endorse.user.js`](nexus-mass-endorse.user.js).
+2. Install the script — either:
+   - **From Greasyfork (recommended):** [Nexus Mods Mass Endorse](https://greasyfork.org/en/scripts/587428-nexus-mods-mass-endorse) → click **Install**.
+   - **From GitHub:** open the raw script and your manager will offer to install it — [`nexus-mass-endorse.user.js`](https://raw.githubusercontent.com/kt-nyx/nexus-mass-endorse/main/nexus-mass-endorse.user.js).
+   - *(or)* create a new script in your manager and paste the contents of [`nexus-mass-endorse.user.js`](nexus-mass-endorse.user.js).
 
-Updates are delivered automatically via the script's `@updateURL`.
+Updates are delivered automatically — via Greasyfork, or the script's `@updateURL` for GitHub installs.
 
 ## Usage
 

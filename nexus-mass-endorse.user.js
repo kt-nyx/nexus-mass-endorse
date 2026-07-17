@@ -13,6 +13,7 @@
 // @supportURL   https://github.com/kt-nyx/nexus-mass-endorse/issues
 // @downloadURL  https://raw.githubusercontent.com/kt-nyx/nexus-mass-endorse/main/nexus-mass-endorse.user.js
 // @updateURL    https://raw.githubusercontent.com/kt-nyx/nexus-mass-endorse/main/nexus-mass-endorse.user.js
+// Greasyfork:   https://greasyfork.org/en/scripts/587428-nexus-mods-mass-endorse
 // ==/UserScript==
 
 (function () {
